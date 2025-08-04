@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL HONEY - تحفة فنية من الطبيعة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FFC107;
+            --primary-dark: #FFA000;
+            --primary-light: #FFECB3;
+            --secondary: #795548;
+            --dark: #1A120B;
+            --light: #FFF9E6;
+            --text: #3E2723;
+            --white: #FFFFFF;
+            --honey-gradient: linear-gradient(135deg, #FFC107 0%, #FF8F00 50%, #FF6D00 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            overflow-x: hidden;
+            perspective: 1000px;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="%23FFC107" d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,10.5A1.5,1.5 0 0,0 10.5,12A1.5,1.5 0 0,0 12,13.5A1.5,1.5 0 0,0 13.5,12A1.5,1.5 0 0,0 12,10.5M7.5,10.5A1.5,1.5 0 0,0 6,12A1.5,1.5 0 0,0 7.5,13.5A1.5,1.5 0 0,0 9,12A1.5,1.5 0 0,0 7.5,10.5M16.5,10.5A1.5,1.5 0 0,0 15,12A1.5,1.5 0 0,0 16.5,13.5A1.5,1.5 0 0,0 18,12A1.5,1.5 0 0,0 16.5,10.5Z"/></svg>'), auto;
+        }
+
+        /* تأثير المؤشر الذهبي */
+        .gold-cursor {
+            position: fixed;
+            width: 30px;
+            height: 30px;
+            background: radial-gradient(circle, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: difference;
+            transform: translate(-50%, -50%);
+            transition: transform 0.1s ease;
+        }
+        
+        /* نظام الإضاءة التفاعلي المتقدم */
+        .advanced-lighting {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at var(--x) var(--y), 
+                rgba(255, 193, 7, 0.2) 0%, 
+                transparent 30%),
+                linear-gradient(to bottom, rgba(26, 18, 11, 0.9) 0%, rgba(62, 39, 35, 0.7) 100%);
+        }
+        
+        /* تأثير العسل السائل التفاعلي */
+        .interactive-honey {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .honey-blob {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: var(--honey-gradient);
+            border-radius: 50%;
+            filter: blur(30px);
+            opacity: 0.3;
+            transform: translate(var(--blob-x), var(--blob-y));
+            transition: transform 2s ease-out;
+            animation: blobPulse 8s infinite alternate;
+        }
+        
+        @keyframes blobPulse {
+            0% { transform: translate(var(--blob-x), var(--blob-y)) scale(1); }
+            50% { transform: translate(var(--blob-x), var(--blob-y)) scale(1.2); }
+            100% { transform: translate(var(--blob-x), var(--blob-y)) scale(0.8); }
+        }
+        
+        /* الهيدر الفاخر مع تأثيرات ثلاثية الأبعاد */
+        .luxury-header {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--dark) 0%, #3E2723 100%);
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+        
+        .holographic-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(135deg, 
+                    rgba(255, 193, 7, 0.05) 0%, 
+                    rgba(255, 160, 0, 0.05) 50%, 
+                    rgba(255, 193, 7, 0.05) 100%);
+            background-size: 200% 200%;
+            animation: holographicMove 20s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes holographicMove {
+            0% { background-position: 0% 0%; }
+            50% { background-position: 100% 100%; }
+            100% { background-position: 0% 0%; }
+        }
+        
+        .header-content {
+            text-align: center;
+            z-index: 10;
+            padding: 0 20px;
+            max-width: 1200px;
+            transform-style: preserve-3d;
+        }
+        
+        .main-title {
+            font-size: 6rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark), var(--primary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 20px rgba(255, 193, 7, 0.3);
+            animation: titleGlow 3s ease-in-out infinite alternate;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .main-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--honey-gradient);
+            border-radius: 5px;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        
+        .main-title:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+        
+        @keyframes titleGlow {
+            0% { text-shadow: 0 0 20px rgba(255, 193, 7, 0.3); }
+            100% { text-shadow: 0 0 40px rgba(255, 193, 7, 0.6), 0 0 60px rgba(255, 160, 0, 0.3); }
+        }
+        
+        .header-subtitle {
+            font-size: 2rem;
+            line-height: 1.6;
+            margin-bottom: 3rem;
+            color: var(--primary-light);
+            position: relative;
+            display: inline-block;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .header-subtitle::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--primary), transparent);
+            animation: subtitleUnderline 3s ease-in-out infinite;
+        }
+        
+        @keyframes subtitleUnderline {
+            0%, 100% { width: 0; left: 50%; }
+            50% { width: 100%; left: 0; }
+        }
+        
+        /* تأثير الزجاج المعشق التفاعلي */
+        .interactive-glass {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0,0 L100,0 L100,100 L0,100 Z" fill="none" stroke="%23FFC107" stroke-width="0.5"/><path d="M0,50 L100,50 M50,0 L50,100" stroke="%23FFC107" stroke-width="0.3" opacity="0.5"/></svg>');
+            background-size: 50px;
+            opacity: 0.1;
+            pointer-events: none;
+            transition: all 0.5s ease;
+        }
+        
+        /* أزرار فاخرة مع تأثيرات ثلاثية الأبعاد */
+        .luxury-btn {
+            position: relative;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--dark);
+            padding: 1.5rem 4rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: none;
+            transition: all 0.5s ease;
+            box-shadow: 0 15px 35px rgba(255, 160, 0, 0.4);
+            overflow: hidden;
+            z-index: 1;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        .luxury-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .luxury-btn:hover {
+            transform: translateY(-5px) rotateX(10deg) scale(1.05);
+            box-shadow: 0 20px 40px rgba(255, 160, 0, 0.6), 0 0 60px rgba(255, 193, 7, 0.3);
+        }
+        
+        .luxury-btn:hover::before {
+            opacity: 1;
+        }
+        
+        .luxury-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, transparent 70%);
+            transform: scale(0);
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+        
+        .luxury-btn:active::after {
+            transform: scale(1);
+            opacity: 1;
+            transition: transform 0s, opacity 0.1s;
+        }
+        
+        .luxury-btn .btn-text {
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        
+        .luxury-btn:hover .btn-text {
+            transform: translateZ(20px);
+        }
+        
+        /* قسم المنتجات الفاخرة بتأثيرات ثلاثية الأبعاد */
+        .luxury-products {
+            padding: 8rem 0;
+            background: linear-gradient(to bottom, var(--dark) 0%, #3E2723 100%);
+            position: relative;
+            overflow: hidden;
+            clip-path: polygon(0 10%, 100% 0, 100% 90%, 0 100%);
+        }
+        
+        .products-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 4rem;
+            margin-bottom: 5rem;
+            color: var(--primary);
+            position: relative;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+            border-radius: 3px;
+            box-shadow: 0 0 20px var(--primary);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+        }
+        
+        .product-card {
+            background: rgba(26, 18, 11, 0.7);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            position: relative;
+            border: 1px solid rgba(255, 193, 7, 0.1);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 193, 7, 0.1) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 1;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-20px) rotateX(5deg) scale(1.03);
+            box-shadow: 0 40px 80px rgba(255, 160, 0, 0.3), 0 0 60px rgba(255, 193, 7, 0.2);
+            border: 1px solid rgba(255, 193, 7, 0.3);
+        }
+        
+        .product-card:hover::before {
+            opacity: 1;
+        }
+        
+        .product-image {
+            height: 350px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.1) rotate(1deg);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+            transform: rotate(15deg);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover .product-badge {
+            transform: rotate(0deg) scale(1.1);
+        }
+        
+        .product-info {
+            padding: 2.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .product-title {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover .product-title {
+            text-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+        }
+        
+        .product-description {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover .product-description {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .product-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover .product-price {
+            transform: scale(1.05);
+        }
+        
+        .product-price::before {
+            content: '';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            margin-left: 0.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .product-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            color: var(--primary);
+            padding: 1rem 2.5rem;
+            border: 2px solid var(--primary);
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: none;
+            transition: all 0.5s ease;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .product-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            z-index: -1;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-btn:hover {
+            color: var(--dark);
+            border-color: transparent;
+        }
+        
+        .product-btn:hover::before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+        
+        /* تأثير العسل السائل ثلاثي الأبعاد */
+        .honey-3d-effect {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .honey-3d-drip {
+            position: absolute;
+            width: 100px;
+            height: 150px;
+            background: var(--honey-gradient);
+            mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 150"><path d="M50 0Q60 30 50 60Q40 90 50 120Q60 150 50 150Q40 150 50 120Q60 90 50 60Q40 30 50 0Z" fill="black"/></svg>');
+            mask-size: contain;
+            mask-repeat: no-repeat;
+            animation: drip 8s infinite ease-in-out;
+            opacity: 0.3;
+            filter: blur(2px);
+            transform-style: preserve-3d;
+        }
+        
+        @keyframes drip {
+            0%, 100% { transform: translateY(0) scale(1) rotateX(0deg); opacity: 0.3; }
+            50% { transform: translateY(50px) scale(1.1) rotateX(20deg); opacity: 0.1; }
+        }
+        
+        /* قسم الخصائص الفريدة بتأثيرات متقدمة */
+        .unique-features {
+            padding: 8rem 0;
+            background: 
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.03"><path d="M50 0L93 25V75L50 100L7 75V25L50 0Z" fill="%23FFC107"/></svg>'), 
+                linear-gradient(to bottom, #1A120B 0%, #000000 100%);
+            background-size: 100px;
+            position: relative;
+            overflow: hidden;
+            clip-path: polygon(0 10%, 100% 0, 100% 90%, 0 100%);
+        }
+        
+        .features-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 5rem;
+        }
+        
+        .feature-card {
+            background: rgba(255, 193, 7, 0.05);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            border: 1px solid rgba(255, 193, 7, 0.1);
+            backdrop-filter: blur(10px);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-15px) rotateX(5deg) scale(1.03);
+            background: rgba(255, 193, 7, 0.1);
+            box-shadow: 0 25px 50px rgba(255, 160, 0, 0.2), 0 0 40px rgba(255, 193, 7, 0.1);
+            border: 1px solid rgba(255, 193, 7, 0.3);
+        }
+        
+        .feature-icon {
+            font-size: 4rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            transition: all 0.5s ease;
+            display: inline-block;
+            text-shadow: 0 0 20px rgba(255, 193, 7, 0.3);
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: scale(1.2) rotateY(20deg);
+            text-shadow: 0 0 30px rgba(255, 193, 7, 0.6);
+        }
+        
+        .feature-title {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .feature-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.5s ease;
+            box-shadow: 0 0 10px var(--primary);
+        }
+        
+        .feature-card:hover .feature-title::after {
+            width: 100px;
+        }
+        
+        .feature-description {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover .feature-description {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* تأثير الجسيمات الذهبية المتقدمة */
+        .gold-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        
+        .gold-particle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: var(--primary);
+            border-radius: 50%;
+            opacity: 0.7;
+            filter: blur(1px);
+            animation: float 15s infinite linear;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.7; }
+            90% { opacity: 0.7; }
+            100% { transform: translateY(-100vh) translateX(100px) rotate(360deg); opacity: 0; }
+        }
+        
+        /* قسم الاتصال الفاخر بتأثيرات ثلاثية الأبعاد */
+        .luxury-contact {
+            padding: 8rem 0;
+            background: linear-gradient(to bottom, #000000 0%, #1A120B 100%);
+            position: relative;
+            overflow: hidden;
+            clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+        }
+        
+        .contact-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        .contact-form {
+            background: rgba(26, 18, 11, 0.8);
+            padding: 5rem;
+            border-radius: 30px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(255, 193, 7, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 193, 7, 0.2);
+            transform-style: preserve-3d;
+            transition: all 0.5s ease;
+            perspective: 1000px;
+        }
+        
+        .contact-form:hover {
+            transform: rotateX(2deg) rotateY(2deg) scale(1.01);
+            box-shadow: 0 40px 80px rgba(255, 160, 0, 0.3), 0 0 60px rgba(255, 193, 7, 0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 3rem;
+            position: relative;
+            transform-style: preserve-3d;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            transition: all 0.3s ease;
+            text-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 193, 7, 0.3);
+            border-radius: 10px;
+            font-size: 1.2rem;
+            color: var(--white);
+            transition: all 0.5s ease;
+            font-family: 'Tajawal', sans-serif;
+            transform-style: preserve-3d;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 20px rgba(255, 193, 7, 0.3), inset 0 0 10px rgba(255, 193, 7, 0.1);
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateZ(10px);
+        }
+        
+        .form-textarea {
+            min-height: 200px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--dark);
+            padding: 1.5rem 5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: none;
+            transition: all 0.5s ease;
+            display: block;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(255, 160, 0, 0.4);
+            transform-style: preserve-3d;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-5px) translateZ(10px);
+            box-shadow: 0 20px 40px rgba(255, 160, 0, 0.6), 0 0 60px rgba(255, 193, 7, 0.2);
+        }
+        
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+        
+        /* الفوتر الفاخر بتأثيرات متقدمة */
+        .luxury-footer {
+            background: #000000;
+            padding: 6rem 0 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer-logo {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 3rem;
+            display: inline-block;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .footer-logo::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+            box-shadow: 0 0 20px var(--primary);
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 4rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            position: relative;
+            text-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .footer-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+            box-shadow: 0 0 10px var(--primary);
+        }
+        
+        .footer-link:hover {
+            color: var(--primary);
+            text-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+        }
+        
+        .footer-link:hover::after {
+            width: 100%;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        
+        .social-link {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-10px) rotateY(180deg) scale(1.1);
+            box-shadow: 0 15px 30px rgba(255, 193, 7, 0.4), 0 0 20px rgba(255, 193, 7, 0.2);
+        }
+        
+        .contact-info {
+            margin-bottom: 3rem;
+        }
+        
+        .contact-item {
+            display: inline-flex;
+            align-items: center;
+            margin: 0 1.5rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            color: var(--primary);
+            text-shadow: 0 0 10px rgba(255, 193, 7, 0.3);
+        }
+        
+        .contact-item i {
+            margin-left: 0.5rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item:hover i {
+            transform: scale(1.2);
+        }
+        
+        .copyright {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 1rem;
+            margin-top: 3rem;
+        }
+        
+        /* تأثيرات النحل ثلاثية الأبعاد المتقدمة */
+        .advanced-bee {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 10Q60 30 70 30Q80 30 90 50Q80 70 70 70Q60 70 50 90Q40 70 30 70Q20 70 10 50Q20 30 30 30Q40 30 50 10" fill="%23FFC107"/><circle cx="35" cy="40" r="5" fill="%231A120B"/><circle cx="65" cy="40" r="5" fill="%231A120B"/><path d="M30 60Q50 65 70 60" stroke="%231A120B" stroke-width="2" fill="none"/></svg>');
+            background-size: contain;
+            z-index: 100;
+            pointer-events: none;
+            animation: flyAdvanced 20s linear infinite;
+            opacity: 0.8;
+            transform-style: preserve-3d;
+            filter: drop-shadow(0 0 10px rgba(255, 193, 7, 0.5));
+        }
+        
+        @keyframes flyAdvanced {
+            0% { transform: translate(0, 0) rotate(0deg) rotateX(0deg) rotateY(0deg) scale(1); opacity: 0.8; }
+            25% { transform: translate(100px, 50px) rotate(90deg) rotateX(20deg) rotateY(10deg) scale(1.1); opacity: 1; }
+            50% { transform: translate(200px, -30px) rotate(180deg) rotateX(-10deg) rotateY(20deg) scale(1); opacity: 0.8; }
+            75% { transform: translate(100px, 80px) rotate(270deg) rotateX(10deg) rotateY(-10deg) scale(0.9); opacity: 1; }
+            100% { transform: translate(0, 0) rotate(360deg) rotateX(0deg) rotateY(0deg) scale(1); opacity: 0.8; }
+        }
+        
+        /* تأثيرات التمرير ثلاثية الأبعاد المتقدمة */
+        .advanced-scroll {
+            opacity: 0;
+            transform: translateY(50px) rotateX(20deg) scale(0.95);
+            transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
+            filter: blur(2px);
+        }
+        
+        .advanced-scroll.active {
+            opacity: 1;
+            transform: translateY(0) rotateX(0) scale(1);
+            filter: blur(0);
+        }
+        
+        /* تأثيرات العسل التفاعلية */
+        .honey-trail {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: var(--primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            mix-blend-mode: screen;
+            transform: translate(-50%, -50%);
+            filter: blur(5px);
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+        
+        /* تأثيرات الضوء التفاعلية */
+        .light-spot {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255,193,7,0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        /* تصميم متجاوب متقدم */
+        @media (max-width: 1200px) {
+            .main-title {
+                font-size: 5rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 3.5rem;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .main-title {
+                font-size: 4rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 3rem;
+            }
+            
+            .contact-form {
+                padding: 3rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 3.5rem;
+            }
+            
+            .luxury-btn {
+                padding: 1.2rem 3rem;
+                font-size: 1.3rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .product-card {
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+                margin: 3rem auto 0;
+            }
+            
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .main-title {
+                font-size: 2.8rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .luxury-btn {
+                padding: 1rem 2.5rem;
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .product-title {
+                font-size: 1.8rem;
+            }
+            
+            .product-description {
+                font-size: 1.1rem;
+            }
+            
+            .product-price {
+                font-size: 2rem;
+            }
+            
+            .footer-links {
+                gap: 1.5rem;
+            }
+            
+            .footer-link {
+                font-size: 1.1rem;
+            }
+            
+            .social-link {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+            }
+            
+            .contact-item {
+                display: block;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- المؤشر الذهبي المخصص -->
+    <div class="gold-cursor" id="goldCursor"></div>
+    
+    <!-- نظام الإضاءة التفاعلي المتقدم -->
+    <div class="advanced-lighting" id="advancedLighting"></div>
+    
+    <!-- تأثير العسل السائل التفاعلي -->
+    <div class="interactive-honey" id="interactiveHoney">
+        <div class="honey-blob" style="--blob-x: 20%; --blob-y: 30%;"></div>
+        <div class="honey-blob" style="--blob-x: 70%; --blob-y: 60%;"></div>
+        <div class="honey-blob" style="--blob-x: 40%; --blob-y: 80%;"></div>
+    </div>
+    
+    <!-- تأثيرات الضوء التفاعلية -->
+    <div class="light-spot" id="lightSpot"></div>
+    
+    <!-- تأثيرات النحل ثلاثية الأبعاد المتقدمة -->
+    <div class="advanced-bee" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+    <div class="advanced-bee" style="top: 70%; left: 80%; animation-delay: 3s;"></div>
+    <div class="advanced-bee" style="top: 40%; left: 60%; animation-delay: 6s;"></div>
+    
+    <!-- الهيدر الفاخر مع تأثيرات ثلاثية الأبعاد -->
+    <header class="luxury-header">
+        <div class="holographic-overlay"></div>
+        <div class="interactive-glass"></div>
+        
+        <div class="header-content">
+            <h1 class="main-title advanced-scroll">ROYAL HONEY</h1>
+            <p class="header-subtitle advanced-scroll">
+                <span style="color: var(--primary);">إبداع طبيعي</span> يجمع بين أصالة الماضي ورفاهية الحاضر
+            </p>
+            <button class="luxury-btn advanced-scroll">
+                <span class="btn-text">اكتشف العسل الذهبي</span>
+                <i class="fas fa-chevron-left" style="margin-right: 0.5rem;"></i>
+            </button>
+        </div>
+        
+        <!-- تأثيرات العسل السائل ثلاثية الأبعاد -->
+        <div class="honey-3d-effect">
+            <div class="honey-3d-drip" style="top: 10%; left: 20%; animation-delay: 1s;"></div>
+            <div class="honey-3d-drip" style="top: 5%; left: 70%; animation-delay: 3s;"></div>
+            <div class="honey-3d-drip" style="top: 15%; left: 50%; animation-delay: 5s;"></div>
+        </div>
+        
+        <!-- تأثير الجسيمات الذهبية -->
+        <div class="gold-particles" id="goldParticles"></div>
+    </header>
+    
+    <!-- قسم المنتجات الفاخرة بتأثيرات ثلاثية الأبعاد -->
+    <section class="luxury-products">
+        <div class="products-container">
+            <h2 class="section-title advanced-scroll">منتجاتنا الاستثنائية</h2>
+            
+            <div class="products-grid">
+                <div class="product-card advanced-scroll">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1280&q=80" alt="عسل زهور الجبل">
+                        <div class="product-badge">العلامة الذهبية</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">عسل زهور الجبل</h3>
+                        <p class="product-description">عسل طبيعي 100% من رحيق زهور الجبال البرية، يتم جمعه يدويًا من خلايا النحل في المناطق النائية</p>
+                        <p class="product-price">$149.99</p>
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-basket" style="margin-right: 0.5rem;"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card advanced-scroll">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558645836-e44122a743ee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1280&q=80" alt="عسل السدر الملكي">
+                        <div class="product-badge">إصدار محدود</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">عسل السدر الملكي</h3>
+                        <p class="product-description">أجود أنواع العسل من أشجار السدر النادرة، يتم انتاجه مرة واحدة سنويًا بكميات محدودة جدًا</p>
+                        <p class="product-price">$299.99</p>
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-basket" style="margin-right: 0.5rem;"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card advanced-scroll">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1280&q=80" alt="عسل البرسيم العضوي">
+                        <div class="product-badge">عضوي معتمد</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">عسل البرسيم العضوي</h3>
+                        <p class="product-description">عسل عضوي معتمد من مزارع البرسيم الخالص، خالي تمامًا من أي مبيدات أو مواد كيميائية</p>
+                        <p class="product-price">$199.99</p>
+                        <button class="product-btn">
+                            <span>أضف إلى السلة</span>
+                            <i class="fas fa-shopping-basket" style="margin-right: 0.5rem;"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم الخصائص الفريدة بتأثيرات متقدمة -->
+    <section class="unique-features">
+        <div class="features-container">
+            <h2 class="section-title advanced-scroll">تميزنا الذي لا يقارن</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="feature-title">جودة لا مثيل لها</h3>
+                    <p class="feature-description">عسلنا يحمل شهادات الجودة العالمية من منظمات الغذاء والدواء في أوروبا وأمريكا</p>
+                </div>
+                
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3 class="feature-title">مصادر طبيعية نقية</h3>
+                    <p class="feature-description">خلايا النحل لدينا تقع في مناطق بعيدة عن التلوث بمسافة لا تقل عن 50 كم</p>
+                </div>
+                
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="feature-title">فحوصات دقيقة</h3>
+                    <p class="feature-description">كل دفعة تخضع لـ 24 تحليل مخبري مختلف قبل اعتمادها للبيع</p>
+                </div>
+                
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <h3 class="feature-title">شحن عالمي فاخر</h3>
+                    <p class="feature-description">شحن خاص بدرجات حرارة مضبوطة لحفظ جودة العسل أثناء النقل</p>
+                </div>
+                
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="feature-title">تغليف فاخر</h3>
+                    <p class="feature-description">عبوات مصممة يدويًا من الزجاج الكريستالي الفاخر</p>
+                </div>
+                
+                <div class="feature-card advanced-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">رضاء مضمون</h3>
+                    <p class="feature-description">ضمان استرداد الأموال إذا لم تكن راضيًا بنسبة 100% عن المنتج</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم الاتصال الفاخر بتأثيرات ثلاثية الأبعاد -->
+    <section class="luxury-contact">
+        <div class="contact-container">
+            <h2 class="section-title advanced-scroll">تواصل مع خبرائنا</h2>
+            
+            <form class="contact-form advanced-scroll">
+                <div class="form-group">
+                    <label for="name" class="form-label">الاسم الكامل</label>
+                    <input type="text" id="name" class="form-input" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" class="form-label">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-input" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone" class="form-label">رقم الهاتف</label>
+                    <input type="tel" id="phone" class="form-input">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" class="form-label">رسالتك</label>
+                    <textarea id="message" class="form-input form-textarea" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <span>إرسال الرسالة</span>
+                    <i class="fas fa-paper-plane" style="margin-right: 0.5rem;"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- الفوتر الفاخر بتأثيرات متقدمة -->
+    <footer class="luxury-footer">
+        <div class="footer-logo">ROYAL HONEY</div>
+        
+        <div class="footer-links">
+            <a href="#" class="footer-link">الرئيسية</a>
+            <a href="#" class="footer-link">منتجاتنا</a>
+            <a href="#" class="footer-link">عن الشركة</a>
+            <a href="#" class="footer-link">شهادات الجودة</a>
+            <a href="#" class="footer-link">الأسئلة الشائعة</a>
+            <a href="#" class="footer-link">سياسة الخصوصية</a>
+        </div>
+        
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                +2001080145935
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                bassemayman321@gmail.com
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                القاهرة، مصر
+            </div>
+        </div>
+        
+        <p class="copyright">© 2023 ROYAL HONEY. جميع الحقوق محفوظة</p>
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        // تأثير المؤشر الذهبي المخصص
+        const cursor = document.getElementById('goldCursor');
+        
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            
+            // تحديث تأثير الضوء
+            const lightSpot = document.getElementById('lightSpot');
+            lightSpot.style.left = e.clientX + 'px';
+            lightSpot.style.top = e.clientY + 'px';
+            lightSpot.style.opacity = '1';
+            
+            // تحديث تأثير العسل التفاعلي
+            updateHoneyBlobs(e.clientX, e.clientY);
+        });
+        
+        // تأثير العسل التفاعلي
+        function updateHoneyBlobs(x, y) {
+            const blobs = document.querySelectorAll('.honey-blob');
+            const centerX = window.innerWidth / 2;
+            const centerY = window.innerHeight / 2;
+            
+            blobs.forEach((blob, index) => {
+                const blobX = parseInt(blob.style.getPropertyValue('--blob-x'));
+                const blobY = parseInt(blob.style.getPropertyValue('--blob-y'));
+                
+                // حساب المسافة بين المؤشر والعنصر
+                const distance = Math.sqrt(Math.pow(x - blobX, 2) + Math.pow(y - blobY, 2));
+                
+                if (distance < 200) {
+                    // حساب زاوية الدفع
+                    const angle = Math.atan2(y - blobY, x - blobX);
+                    const force = (200 - distance) / 20;
+                    
+                    const newX = blobX - Math.cos(angle) * force;
+                    const newY = blobY - Math.sin(angle) * force;
+                    
+                    blob.style.setProperty('--blob-x', newX + 'px');
+                    blob.style.setProperty('--blob-y', newY + 'px');
+                }
+            });
+        }
+        
+        // تأثيرات التمرير ثلاثية الأبعاد المتقدمة
+        const scrollElements = document.querySelectorAll('.advanced-scroll');
+        
+        const elementInView = (el) => {
+            const elementTop = el.getBoundingClientRect().top;
+            return (
+                elementTop <= (window.innerHeight || document.documentElement.clientHeight) * 0.75
+            );
+        };
+        
+        const displayScrollElement = (element) => {
+            element.classList.add('active');
+        };
+        
+        const handleScrollAnimation = () => {
+            scrollElements.forEach((el) => {
+                if (elementInView(el)) {
+                    displayScrollElement(el);
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', () => {
+            handleScrollAnimation();
+        });
+        
+        // إنشاء جسيمات ذهبية
+        function createGoldParticles() {
+            const container = document.getElementById('goldParticles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'gold-particle';
+                
+                // تحديد مواقع عشوائية
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const size = 5 + Math.random() * 10;
+                const delay = Math.random() * 15;
+                const duration = 10 + Math.random() * 20;
+                
+                particle.style.left = `${left}%`;
+                particle.style.top = `${top}%`;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.animationDelay = `${delay}s`;
+                particle.style.animationDuration = `${duration}s`;
+                
+                container.appendChild(particle);
+            }
+        }
+        
+        // تأثير مسار العسل عند تحريك الماوس
+        const honeyTrail = [];
+        const trailLength = 10;
+        
+        for (let i = 0; i < trailLength; i++) {
+            const trail = document.createElement('div');
+            trail.className = 'honey-trail';
+            trail.style.opacity = '0';
+            document.body.appendChild(trail);
+            honeyTrail.push(trail);
+        }
+        
+        let trailIndex = 0;
+        
+        document.addEventListener('mousemove', (e) => {
+            const trail = honeyTrail[trailIndex];
+            trail.style.left = e.clientX + 'px';
+            trail.style.top = e.clientY + 'px';
+            trail.style.opacity = '0.7';
+            
+            setTimeout(() => {
+                trail.style.opacity = '0';
+                trail.style.transform = `translate(-50%, -50%) scale(2)`;
+            }, 300);
+            
+            trailIndex = (trailIndex + 1) % trailLength;
+        });
+        
+        // تهيئة العناصر عند التحميل
+        document.addEventListener('DOMContentLoaded', () => {
+            handleScrollAnimation();
+            createGoldParticles();
+            
+            // إنشاء المزيد من النحل ثلاثي الأبعاد
+            for (let i = 0; i < 2; i++) {
+                createAdvancedBee();
+            }
+            
+            // تهيئة جزيئات العسل في الخلفية
+            initAdvancedParticles();
+        });
+        
+        function createAdvancedBee() {
+            const bee = document.createElement('div');
+            bee.className = 'advanced-bee';
+            
+            const left = Math.random() * 100;
+            const top = Math.random() * 100;
+            const delay = Math.random() * 10;
+            
+            bee.style.left = `${left}%`;
+            bee.style.top = `${top}%`;
+            bee.style.animationDelay = `${delay}s`;
+            
+            document.body.appendChild(bee);
+        }
+        
+        function initAdvancedParticles() {
+            particlesJS('goldParticles', {
+                "particles": {
+                    "number": {
+                        "value": 80,
+                        "density": {
+                            "enable": true,
+                            "value_area": 800
+                        }
+                    },
+                    "color": {
+                        "value": "#FFC107"
+                    },
+                    "shape": {
+                        "type": "circle",
+                        "stroke": {
+                            "width": 0,
+                            "color": "#000000"
+                        },
+                        "polygon": {
+                            "nb_sides": 5
+                        }
+                    },
+                    "opacity": {
+                        "value": 0.5,
+                        "random": true,
+                        "anim": {
+                            "enable": true,
+                            "speed": 1,
+                            "opacity_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "size": {
+                        "value": 4,
+                        "random": true,
+                        "anim": {
+                            "enable": true,
+                            "speed": 2,
+                            "size_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "line_linked": {
+                        "enable": true,
+                        "distance": 150,
+                        "color": "#FFA000",
+                        "opacity": 0.4,
+                        "width": 1
+                    },
+                    "move": {
+                        "enable": true,
+                        "speed": 1.5,
+                        "direction": "none",
+                        "random": true,
+                        "straight": false,
+                        "out_mode": "bounce",
+                        "bounce": false,
+                        "attract": {
+                            "enable": true,
+                            "rotateX": 600,
+                            "rotateY": 1200
+                        }
+                    }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": {
+                        "onhover": {
+                            "enable": true,
+                            "mode": "grab"
+                        },
+                        "onclick": {
+                            "enable": true,
+                            "mode": "push"
+                        },
+                        "resize": true
+                    },
+                    "modes": {
+                        "grab": {
+                            "distance": 140,
+                            "line_linked": {
+                                "opacity": 1
+                            }
+                        },
+                        "bubble": {
+                            "distance": 400,
+                            "size": 40,
+                            "duration": 2,
+                            "opacity": 8,
+                            "speed": 3
+                        },
+                        "repulse": {
+                            "distance": 200,
+                            "duration": 0.4
+                        },
+                        "push": {
+                            "particles_nb": 4
+                        },
+                        "remove": {
+                            "particles_nb": 2
+                        }
+                    }
+                },
+                "retina_detect": true
+            });
+        }
+        
+        // تأثيرات ثلاثية الأبعاد متقدمة
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ alpha: true });
+        
+        // يمكنك إضافة هذا الجزء إذا كنت تريد عرض 3D فعلي
+        // document.querySelector('.honey-3d-container').appendChild(renderer.domElement);
+        
+        camera.position.z = 5;
+        
+        function animate() {
+            requestAnimationFrame(animate);
+            renderer.render(scene, camera);
+        }
+        
+        animate();
+        
+        // تحديث نظام الإضاءة التفاعلي
+        const lightingSystem = document.getElementById('advancedLighting');
+        
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX;
+            const y = e.clientY;
+            lightingSystem.style.setProperty('--x', `${x}px`);
+            lightingSystem.style.setProperty('--y', `${y}px`);
+        });
+    </script>
+</body>
+</html>
